@@ -1,8 +1,21 @@
 # Assigned project · Data Warehouse de Consumo de Agua de la CDMX
 
+**(APA 7)** Velázquez Arrieta, E. U., Pulido Morales, O. F., García López, E., Hernández Martínez, C. A., & Hurtado Avilés, G. (2026). Territorial information retrieval from heterogeneous open data through the construction of a data warehouse for water management in Mexico City. En ICOKG 2026. Springer. (En prensa)
+
+| Resource | Link |
+|---|---|
+| Original repository (not updated version) | https://github.com/gabrielhuav/Data_Warehouse_static |
+| Original repository (Backend version): | https://github.com/gabrielhuav/data_warehouse_cdmx |
+| My fork / clone of the repository |  https://github.com/val0444/Data_Warehouse_static |
+| Original updated manuscript | https://github.com/val0444/Data_Warehouse_IJCOPI/blob/main/paper/ijcopi/dw_agua_IJCOPI_v3_grafo.docx |
+| Updated repository | https://github.com/gabrielhuav/Data_Warehouse_IJCOPI |
+| My fork / clone of the updated repository | https://github.com/val0444/Data_Warehouse_IJCOPI |
+
 ## Partial 1
 
-Original article, repository revision, downloaded project setup, and dimensional warehouse tables.
+Repository revision, downloaded project setup, and dimensional warehouse tables.
+
+Original Paper: [["Territorial Information Retrieval from Heterogeneous Open Data through the Construction of a Data Warehouse for Water Management in Mexico City"]](./Paper_38_1.pdf)
 
 Evidence: [Partial 1 PDF](./parcial-1/Parcial-1-Proyecto-asignado-Agua-CDMX.pdf)
 
