@@ -77,7 +77,7 @@ Sistema terminado de gestión de préstamos: registro con verificación por corr
   <a href="propio/README.md#parcial-3"><img alt="Detalles del proyecto propio" src="https://img.shields.io/badge/Detalles%20del%20proyecto-6F1D46?style=for-the-badge"></a>
   <a href="https://github.com/hacmoni2/proyecto_propio"><img alt="Código fuente del proyecto propio" src="https://img.shields.io/badge/C%C3%B3digo%20fuente-116466?style=for-the-badge&amp;logo=github"></a>
   <a href="PENDIENTE_URL_APP"><img alt="Aplicación pública" src="https://img.shields.io/badge/Aplicaci%C3%B3n%20p%C3%BAblica-116466?style=for-the-badge"></a>
-  <a href="https://youtu.be/MsdJQWhF4Ds"><img alt="Ver la demostración en YouTube" src="https://img.shields.io/badge/Demo%20YouTube-116466?style=for-the-badge&amp;logo=youtube"></a>
+  <a href="https://drive.google.com/file/d/1SRFAnfzkFkX3O-DRUYc6Pwm7FbmUq-JD/view?usp=drivesdk"><img alt="Ver la demostración en YouTube" src="https://img.shields.io/badge/Demo%20YouTube-116466?style=for-the-badge&amp;logo=youtube"></a>
 </p>
 
 [Aportaciones del equipo](https://github.com/hacmoni2/proyecto_propio/commits/main) · [GitHub Pages](https://hacmoni2.github.io/ladingpa/)
