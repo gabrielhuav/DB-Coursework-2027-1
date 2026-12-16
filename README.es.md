@@ -1066,12 +1066,12 @@ Implemented two improvements on top of the updated R3 observatory: (1) normalize
 </details>
 
 <details>
-<summary><b>naxxinivaldezadame / alejamartin / renemalagon</b> · Farmacia VitalMed · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>25 capturas</i></summary>
+<summary><b>naxxinivaldezadame / alejamartin / reneemg</b> · Farmacia VitalMed · Municipal Public Works Data Warehouse (PublicMunicipalWorks_IJCOPI) · <i>25 capturas</i></summary>
 
 <p align="center">
   <a href="https://github.com/naxxinivaldezadame"><img src="https://img.shields.io/badge/naxxinivaldezadame-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="naxxinivaldezadame" loading="lazy"></a>
   <a href="https://github.com/alejamartin"><img src="https://img.shields.io/badge/alejamartin-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="alejamartin" loading="lazy"></a>
-  <a href="https://github.com/renemalagon"><img src="https://img.shields.io/badge/renemalagon-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="renemalagon" loading="lazy"></a>
+  <a href="https://github.com/reneemg"><img src="https://img.shields.io/badge/reneemg-116466?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="reneemg" loading="lazy"></a>
   <a href="proyectos/3CV2/Compila-Pero-No-Corre/README.md"><img src="https://img.shields.io/badge/Portafolio%20del%20equipo-6F1D46?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portafolio del equipo" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/7"><img src="https://img.shields.io/badge/PR%20%237-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #7" loading="lazy"></a>
   <a href="https://github.com/gabrielhuav/DB-Coursework-2027-1/pull/41"><img src="https://img.shields.io/badge/PR%20%2341-6F1D46?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="PR #41" loading="lazy"></a>
@@ -3708,7 +3708,7 @@ Cada estudiante de los equipos de este semestre. Selecciona una foto para abrir 
 <tr>
 <td align="center" width="16%"><a href="https://github.com/Ouh-danikalol"><img src="https://github.com/Ouh-danikalol.png?size=120" width="64" height="64" alt="Ouh-danikalol" loading="lazy"><br><sub>Ouh-danikalol</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/pablo140706"><img src="https://github.com/pablo140706.png?size=120" width="64" height="64" alt="pablo140706" loading="lazy"><br><sub>pablo140706</sub></a></td>
-<td align="center" width="16%"><a href="https://github.com/renemalagon"><img src="https://github.com/renemalagon.png?size=120" width="64" height="64" alt="renemalagon" loading="lazy"><br><sub>renemalagon</sub></a></td>
+<td align="center" width="16%"><a href="https://github.com/reneemg"><img src="https://github.com/reneemg.png?size=120" width="64" height="64" alt="reneemg" loading="lazy"><br><sub>reneemg</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/tiagosanchezrod-ux"><img src="https://github.com/tiagosanchezrod-ux.png?size=120" width="64" height="64" alt="tiagosanchezrod-ux" loading="lazy"><br><sub>tiagosanchezrod-ux</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/val0444"><img src="https://github.com/val0444.png?size=120" width="64" height="64" alt="val0444" loading="lazy"><br><sub>val0444</sub></a></td>
 <td align="center" width="16%"><a href="https://github.com/ValeAlonso-star"><img src="https://github.com/ValeAlonso-star.png?size=120" width="64" height="64" alt="ValeAlonso-star" loading="lazy"><br><sub>ValeAlonso-star</sub></a></td>
